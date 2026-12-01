@@ -32,5 +32,5 @@ server.js    本地代理      Node.js · 零第三方依赖
 
 ---
 
-<sub>MIT Licensed · 目前专注于 Ripple</sub>
+<sub>MIT Licensed · 目前专注于 Ripple</sub><br>
 <sub>简洁即可，不需要太复杂</sub>
